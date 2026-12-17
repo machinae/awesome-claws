@@ -48,6 +48,7 @@ access.
 - **[Hermes Agent](https://github.com/NousResearch/hermes-agent)** - Python / TypeScript - Self-improving AI agent with autonomous skill creation, persistent memory, multi-platform messaging, and subagent delegation.
 - **[Atombot](https://github.com/daegwang/atombot)** - Python - Atomic-lightweight personal AI assistant (~500 LOC core) with multi-provider support, local model autodetection, a Telegram gateway, persistent memory, and scheduled reminders.
 
+- **[Threebot](https://github.com/swk-tools/threebot)** - TypeScript - Self-hosted personal AI agents app built on T3 Code with persistent Markdown memory, scheduled routines, encrypted local Vault, MCP integrations, and mobile PWA using existing Claude, Codex, or Gemini subscriptions.
 
 ## Contributing
 
